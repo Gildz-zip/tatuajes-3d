@@ -1,8 +1,10 @@
 # Tatuajes 3D
 
-Visor 3D para planear tatuajes sobre un modelo con mi complexión física.
+Planificador de tatuajes sobre un cuerpo en 3D.
 
-- Gira, acerca y salta a las vistas de espalda, frente, perfil, brazo y cuerpo entero.
-- Panel de tatuajes: tamaño en centímetros, giro, mostrar u ocultar y recolocar con un clic sobre la piel.
+- Sube diseños, arrástralos por la piel y ajusta tamaño (en cm) y giro.
+- El diseño se adapta a la curvatura de la piel y se mueve con la postura de los brazos.
+- Medidas propias, tonos de piel y simulación orientativa del paso de los años.
+- Varios planes, comparador, plantilla a tamaño real y ficha en PDF.
 
 Cuerpo creado a partir de la malla base de [MakeHuman](https://github.com/makehumancommunity/makehuman) (CC0). Renderizado con [three.js](https://threejs.org).
